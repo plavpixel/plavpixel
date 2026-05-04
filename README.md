@@ -1,16 +1,22 @@
-## Hi there 👋
+# I'm Haris (plavpixel)
 
-<!--
-**plavpixel/plavpixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I make things and think about things -- logic, history, faith, technology, and whatever lasts.
 
-Here are some ideas to get you started:
+Learn more about me here: [plavpixel.xyz](https://plavpixel.xyz)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+You won't find my active work here anymore. I am active on Codeberg, a community-driven forge that better aligns with my values.
+
+GitHub is a social network that happens to host code. Codeberg is a forge that happens to have a community. I prefer the latter.
+
+Find me here: [codeberg.org/plavpixel](https://codeberg.org/plavpixel)
+
+---
+
+I still keep this account for:
+- Following a few projects
+- Occasional issues or comments
+- Historical activity
+
+but all new code, writing, and tools etc are on Codeberg.
